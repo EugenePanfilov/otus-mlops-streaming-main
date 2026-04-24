@@ -161,4 +161,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:
+        import traceback
+        print("ERROR: replay_to_kafka_spark.py failed with exception", flush=True)
+        traceback.print_exc()
+        raise

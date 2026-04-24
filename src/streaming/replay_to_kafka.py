@@ -151,10 +151,12 @@ def build_producer(args) -> Producer:
         "sasl.password": args.password,
         "ssl.ca.location": args.ca_file,
         "client.id": "fraud-replay-producer",
-        "acks": "all",
-        "compression.type": "zstd",
-        "linger.ms": 20,
-        "batch.num.messages": 1000,
+        "acks": "1",
+        "compression.type": "none",
+        "linger.ms": 0,
+        "batch.num.messages": 100,
+        "message.timeout.ms": 60000,
+        "request.timeout.ms": 30000,
     }
 
     return Producer(conf)

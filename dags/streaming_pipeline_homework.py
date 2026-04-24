@@ -56,7 +56,7 @@ MODEL_ALIAS = "champion"
 CHECKPOINT_LOCATION = f"s3a://{S3_BUCKET_NAME}/checkpoints/fraud-score-stream"
 SCORE_STREAM_SCRIPT_PATH = f"{S3_SRC_BUCKET}/streaming/score_stream.py"
 REPLAY_PRODUCER_SCRIPT_PATH = f"{S3_SRC_BUCKET}/streaming/replay_to_kafka_spark.py"
-REPLAY_INPUT_PATH = f"s3a://{S3_BUCKET_NAME}/data/input_data/2019-08-22-sample-100k.txt"
+REPLAY_INPUT_PATH = f"s3a://{S3_BUCKET_NAME}/input_data/2019-08-22-sample-100k.txt"
 
 # Создание подключения для Object Storage
 YC_S3_CONNECTION = Connection(
